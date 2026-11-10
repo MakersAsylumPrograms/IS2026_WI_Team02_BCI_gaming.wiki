@@ -1,5 +1,6 @@
-* **[Project Details](Home)**
-* **[ReadME_1st](ReadME_1st)**
+* **[EqualCare Overview](Home)**
+* **[Project Details & Status](Project-Details)**
+* **[Read This First](ReadME_1st)**
 * **[Bill of Materials (BOM)](Bill-of-Materials-(BOM))**
 * **[Circuit & CAD Files](Circuit-&-CAD-Files)**
 * **[Day 1](Day-1)**
