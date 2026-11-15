@@ -9,6 +9,7 @@
 * **[Day 4](Day-4)**
 * **[Day 5](Day-5)**
 * **[Day 6](Day-6)**
+* **[Day 7](Day-7)**
 * **[Media Gallery](Media-Gallery)**
 * **[License](License)**
 * **[SDG Goals Associated](SDG-Goals-Associated)**
